@@ -1,0 +1,56 @@
+"6UTpww8whKQ8vibo55GKC1Xk5NICvzA5", // 小度在家X6Pro电信版
+"CWpGGuLKCSAqrat2BoGaoZxmpspMUB2p", // 小度在家1C联通畅享版
+"CvdXSkxYSvmdQpmgRB0IR9bCD8ymybah", // 小度在家1C电信畅享版
+"GYS9EnnW2N2Rhn5waNXBAfWchrCnhrxC", // 小度在家X7B电信版
+"QFIRbxWAlmtmHY1e6cIIqabIZ1U53pBL", // 小度在家mini_B电信版
+"UbKHQveGf1VoQmB0jLEFFO8KgPOeNDMl", // 小度在家mini_B移动版
+"aINW15lF1HaPHA43ZjcAY6VmPfCPO3ro", // 小度在家H6联通版
+"gZG8taAoLmRhSReVNYG7AeLGzHPTbBRe", // 小度在家T10
+"gcqbGHMOXx3xptLLZCidHxIKRk7fnqcp", // 小度在家X7B移动版
+"l9oRnhBmFS8iEFBa6kiai6RIazGQGPQn", // X8儿童版
+"lNwEAEASbln5FhNTs7A8oDGW3TlQ2khy", // 小度在家1s
+"lZGbBjRgZmXf5RlGZGEVuOzqWDBitLHc", // 小度在家2Sm联通版
+"o7csD9GRPDD1jIhqfpnx8RchrH7wKuaP", // 小度在家1X电信版
+"puvUyAZHyWaZR3wlWVhKGyEh7iqjWNdA", // 小度在家X7B
+"ss6GPmrwGT9xlvgsP406hg65K1emQ7sg", // 小度在家X10_B公开版
+"t1xvAVyPPaGNQkeLsoDxTU6GK041YviI", // 小度在家2Sm移动版
+"uk2QuN6jubGUnbw6G8HMZrI2OaI4t1NR", // 小度在家X10_B联通版
+"vgO5fnsQ8YtDP4vDK4Ff5YbS2D6RrkK2", // 小度在家1A
+"xQn6ApUcZZ77pP9gMLZwuHB0uujFXHst", // 小度在家1C电信版
+"EPh64gFXqGUpAmLiibCswNCgWBkwThS8", // 小度智能屏9C公开版
+"v7VVEP30O7dyXiOE0YqQCP8kMTYsfB6R", // 小度智能屏9C移动版
+"KQ70SqzAR3TyPXIAIjKqOuwd8YVnS43g", // 小度智能屏9C联通版
+"IChEi8YWbTknN2XfhNUWt7tlwQNYwNd7", // 小度在家X9
+"719u1RfGn6gZLXVpj6GUEpFnoyTxWGYK", // 小度在家X10AG
+"IrULaYxlpPvHZu6efrNL4qGXpMlOMTgr", // 小度在家X5S
+"w0xc01Wzr5BwWPoHAZOXQqg2PdaWZ55W", // 小度在家X8广电版
+"Vo0jec2cvFKGmCWjsgECzgWg5gk7pp0o", // 小度在家X10_A
+"eG7GAiVx2mmThlAeaGGjfYutnkq08BAx", // 小度在家mini_C
+"UMpdlYLDNHTKaBBzBlRRvgtNCuvUK5MU", // 小度在家X8Slite
+"TAyCbO6tU1uyTp7VC7oe3dNUz6LNUGhY", // 小度在家4K移动版
+"p9wUqEzCDLxGiiItD2IEgOPSlG2EHjIt", // 小度在家4K广电版
+"5Hr28db5mGM0oNqDIgLhEYlKFwXzEQ7f", // 小度在家4K联通版
+"VcQrhjXwTi4MOSCr4qUDY2jmDJia9nAk", // 小度在家X9Pro
+"uJiGZYS4l91bQdzfYpdXqtXuyQCulSdZ", //小度在家8C通力电信版
+"FSLTF005PN1woattGzOXEfa3xDg1slL8", //小度在家8C通力移动版
+"JkSCZmBKWIDtvHP8EfSFGHypY5v0etJQ", //小度在家8CLite公开版
+"t1RU6ap9Z0ngc5OmqPJ8iz00L5sEnnxr", //小度在家8CLite移动版
+"GqWSAMMzFaATNoeC2xOfyqv5tKtpnbbE", //小度在家8CLite联通版
+"9D4BgoYwugSgz5H5sBTiM6lw2Ns46KVu", //小度在家X9Lite公开版
+"cC2kM9TMUUC6drXL2umJrbepy4ojVCc7", //小度在家9CLite公开版
+"Ay3GCbR8ruP2brZipqaWIvR0ybryHodj", //小度在家9CLite移动版
+"xsAEmVa7CpaLwowhD6vlzKz8OfMVOLrP", //小度在家9CLite联通版
+"rk4rW7tqKXvvkkMzudECn4vnsLTVpLjB", //小度在家X9ProLite公开版
+"O8BHG1Bhejyn5MuegZV2Netxl4s6hazi", //黄山公开版
+"Z1GRrWAAqlHoy05KbacGWQtuOVEyphfi", //黄山移动版
+"4a8vBk88MBJJzQbULd3vxEQ4VdKQgiCp", //黄山联通版
+"SUlzf22dxTslBaeEAeVu4N0KFza1WM0e", //庐山公开版
+"WcVy1y94XQbMpucoBXZisyKdbHBLirbp", //庐山移动版
+"dYCUL8qjt9C51tWSiLzJk1FQiGhNuqOq", //庐山联通版
+"UIMQEl5FFhoI8SdRmPFO0exMai1IIrvI", //黄山广电版
+"Hv549e1acPzs1RmR1W67wlszccsCaDFn", //庐山广电版
+"3p79vZbfqFZMyZtwAwEIXbKshMwTaz6y", //小度在家晨辉
+"rYaFV6Jygbof7xz1H4nEOpkIAYOeS054", //小度在家4KLite广电版
+"gdi4SfUYd9dBdqnk9SgUo1xmjoWDiBuH", //小度在家4KLite联通版
+"oqwOVGKYCNeAymqWLMDELhOIUCtdv7Sw", //小度在家4KLite移动版
+"yZmNrEPldk2ef6CGylg0TmuqPE0iINWE", //小度在家4KLite电信版

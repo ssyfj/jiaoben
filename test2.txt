@@ -1,0 +1,38 @@
+芭比    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39676# "}
+米奇    bsttv://{"uri":"bestv.ott.action.online.main:|4|||54003#54004# "}
+    
+奥特曼    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#80943# "}
+
+小猪佩奇    bsttv://{"uri":"bestv.ott.action.online.main:|4|||SMG_NICKTV#NICKTV_XZPQ# "}
+
+小马宝莉    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39673# "}
+
+汪汪队    bsttv://{"uri":"bestv.ott.action.online.main:|4|||SMG_NICKTV#38507# "}
+
+超级飞侠    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#60586# "}
+
+熊出没    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39675# "}
+
+海绵宝宝    bsttv://{"uri":"bestv.ott.action.online.main:|4|||SMG_NICKTV#NICKTV_HMBB# "}
+
+可爱巧虎岛    bsttv://{"uri":"bestv.ott.action.online.main:|4|||SMG_QHLL#SMG_QHLL_KAQHD# "}
+
+哈小浪    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#60585# "}
+
+柯南    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39672# "}
+
+喜羊羊    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#81430# "}
+
+飞狗MOCO    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#64633# "}
+
+猪猪侠    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39677# "}
+
+大头儿子    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39674# "}
+
+萌鸡小队    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#60587# "}
+
+哆啦A梦    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39668# "}
+百变校巴    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#65306# "}
+蜡笔小新    bsttv://{"uri":"bestv.ott.action.online.main:|4|||39667#39671# "}
+少儿栏目筛选    bsttv://{'uri':'bestv.ott.action.online.main:|4|||SMG_HAHA'}
+全局搜索筛选    bsttv://{"uri":"bestv.ott.action.retrieval:少儿|||||"}

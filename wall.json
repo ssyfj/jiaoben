@@ -1,0 +1,2698 @@
+{
+    "rules": [
+        {
+            "name": "chunxiaoYangguang_6c8c2f42151c2800ab77e283347a2ef3_88228",
+            "condition": {
+                "rid": [
+                    "6c8c2f42151c2800ab77e283347a2ef3"
+                ],
+                "group_id": [
+                    "88228"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "1730443596950",
+                    "1730444649840",
+                    "1730444678903",
+                    "221103170801639189-yg",
+                    "221103170801639191-yg",
+                    "221103170801639192-yg",
+                    "221103170801639193-yg",
+                    "221103170801639194-yg",
+                    "221103170801639195_10-yg",
+                    "221103170801639196_10-yg",
+                    "221103170801639197_10-yg",
+                    "221103170801639198_10-yg",
+                    "221103170801639199_10-yg",
+                    "221103170801639200_10-yg",
+                    "221103170801639201_10-yg",
+                    "221103170801639202_10-yg"
+                ]
+            }
+        },
+        {
+            "name": "chunxiaoYangguang_6c8c2f42151c2800ab77e283347a2ef3_88226",
+            "condition": {
+                "rid": [
+                    "6c8c2f42151c2800ab77e283347a2ef3"
+                ],
+                "group_id": [
+                    "88226"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "1736489592631",
+                    "1736243153158",
+                    "1730444107168",
+                    "1736498749318",
+                    "1730432012990",
+                    "1735547402633",
+                    "1736507043301",
+                    "221103170801639189-yg",
+                    "221103170801639191-yg",
+                    "221103170801639192-yg",
+                    "221103170801639193-yg",
+                    "221103170801639194-yg",
+                    "221103170801639195_10-yg",
+                    "221103170801639196_10-yg",
+                    "221103170801639197_10-yg",
+                    "221103170801639198_10-yg",
+                    "221103170801639199_10-yg",
+                    "221103170801639200_10-yg",
+                    "221103170801639201_10-yg",
+                    "221103170801639202_10-yg"
+                ]
+            }
+        },
+        {
+            "name": "chunxiaoYangguang_6c8c2f42151c2800ab77e283347a2ef3",
+            "condition": {
+                "rid": [
+                    "6c8c2f42151c2800ab77e283347a2ef3"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "1730443596950",
+                    "1730444649840",
+                    "1730444678903",
+                    "221103170801639189-yg",
+                    "221103170801639191-yg",
+                    "221103170801639192-yg",
+                    "221103170801639193-yg",
+                    "221103170801639194-yg",
+                    "221103170801639195_10-yg",
+                    "221103170801639196_10-yg",
+                    "221103170801639197_10-yg",
+                    "221103170801639198_10-yg",
+                    "221103170801639199_10-yg",
+                    "221103170801639200_10-yg",
+                    "221103170801639201_10-yg",
+                    "221103170801639202_10-yg"
+                ]
+            }
+        },
+        {
+            "name": "chunxiaoYangguang-default",
+            "condition": {
+                "rid": [
+                    "6c8c2f42151c2800ab77e283347a2ef3"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "221103170801639189-yg",
+                    "221103170801639191-yg",
+                    "221103170801639192-yg",
+                    "221103170801639193-yg",
+                    "221103170801639194-yg",
+                    "221103170801639195_10-yg",
+                    "221103170801639196_10-yg",
+                    "221103170801639197_10-yg",
+                    "221103170801639198_10-yg",
+                    "221103170801639199_10-yg",
+                    "221103170801639200_10-yg",
+                    "221103170801639201_10-yg",
+                    "221103170801639202_10-yg"
+                ]
+            }
+        },
+        {
+            "name": "qiuyue",
+            "condition": {
+                "rid": [
+                    "3c5791a7ec9b12ba5fd68790364aa4c5"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "221103170801639205",
+                    "221103170801639203",
+                    "221103170801639204-default"
+                ]
+            }
+        },
+        {
+            "name": "chunhui",
+            "condition": {
+                "rid": [
+                    "6b00dd1f35800a7ee5aef2508a22d612",
+                    "542a79a79722811dd570145fd9fcc72c"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "221103170801639189-4K",
+                    "221103170801639191-4K",
+                    "221103170801639192-4K",
+                    "221103170801639193-4K",
+                    "221103170801639194-4K-default",
+                    "221103170801639195-4K",
+                    "221103170801639196-4K",
+                    "221103170801639197-4K",
+                    "221103170801639198-4K",
+                    "221103170801639199-4K",
+                    "221103170801639200-4K",
+                    "221103170801639201-4K",
+                    "221103170801639202-4K"
+                ]
+            }
+        },
+        {
+            "name": "chunxiao_gte_86",
+            "condition": {
+                "rid": [
+                    "178cbefb4056b2298b60285b604ca20b",
+                    "eb24812e0453eeeb540612f6741206e0"
+                ],
+                "didp_version_v2": {
+                    "_gte": "86"
+                }
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "221103170801639189-default",
+                    "221103170801639191",
+                    "221103170801639192",
+                    "221103170801639193",
+                    "221103170801639194",
+                    "221103170801639195_10",
+                    "221103170801639196_10",
+                    "221103170801639197_10",
+                    "221103170801639198_10",
+                    "221103170801639199_10",
+                    "221103170801639200_10",
+                    "221103170801639201_10",
+                    "221103170801639202_10"
+                ]
+            }
+        },
+        {
+            "name": "chunxiao_lt_86",
+            "condition": {
+                "rid": [
+                    "178cbefb4056b2298b60285b604ca20b",
+                    "eb24812e0453eeeb540612f6741206e0"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "221103170801639189-default",
+                    "221103170801639191",
+                    "221103170801639192",
+                    "221103170801639193"
+                ]
+            }
+        },
+        {
+            "name": "chunhua",
+            "condition": {
+                "rid": [
+                    "20da40ddc571014f108cc4ee911249cf",
+                    "b3105def2a61b122ae9bb2ad1477d9f5",
+                    "d2ba383b78b953ee2db589967c1f559e"
+                ]
+            },
+            "config": {
+                "wallpaper_ids": [
+                    "221103170801639189",
+                    "221103170801639191",
+                    "221103170801639192",
+                    "221103170801639193",
+                    "221103170801639194-default",
+                    "221103170801639195_10",
+                    "221103170801639196_10",
+                    "221103170801639197_10",
+                    "221103170801639198_10",
+                    "221103170801639199_10",
+                    "221103170801639200_10",
+                    "221103170801639201_10",
+                    "221103170801639202_10"
+                ]
+            }
+        }
+    ],
+    "default_config": {
+        "wallpaper_ids": [
+            "000001",
+            "000002",
+            "000003",
+            "000004",
+            "211103164949451794",
+            "211103165205908073",
+            "211103165416702981",
+            "211103165750428060",
+            "211103170201203540",
+            "211103170402657267",
+            "211103170614215322",
+            "211103170801639189",
+            "200001"
+        ]
+    },
+    "data_set": {
+        "200001": {
+            "id": "200001",
+            "title": "本地相册",
+            "type": "ALBUM",
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://oss-media.cdn.bcebos.com/oss/im_wallpaper_custom_default__w160_h256_33K.5cc5e0d.webp"
+            },
+            "rank": 200001,
+            "default": 0
+        },
+        "000001": {
+            "id": "000001",
+            "title": "默认",
+            "type": "COLOR",
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_default_small__w96_h56_17K.8eb655f.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_default.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_default.png@f_webp,q_90"
+            },
+            "rank": 1,
+            "default": 1
+        },
+        "000002": {
+            "id": "000002",
+            "title": "朱丹",
+            "type": "COLOR",
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_red_small__w96_h56_14K.bf8bca6.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_red_wallpaper.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_red_wallpaper.png@f_webp,q_90"
+            },
+            "rank": 2,
+            "default": 0
+        },
+        "000003": {
+            "id": "000003",
+            "title": "墨青",
+            "type": "COLOR",
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://oss-media.cdn.bcebos.com/oss/im_wallpaper_greet__w156_h156_13K.c57e971.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_greet_wallpaper.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_greet_wallpaper.png@f_webp,q_90"
+            },
+            "rank": 3,
+            "default": 0
+        },
+        "000004": {
+            "id": "000004",
+            "title": "蔚蓝",
+            "type": "COLOR",
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_blue_small__w96_h56_13K.840a064.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_blue_wallpaper.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_blue_wallpaper.png@f_webp,q_90"
+            },
+            "rank": 4,
+            "default": 0
+        },
+        "211103164949451794": {
+            "id": "211103164949451794",
+            "title": "俯瞰岛屿",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_ocean_small__w96_h56_143K.45c0227.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_ocean.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_ocean.png@f_webp,q_90"
+            },
+            "rank": 100001,
+            "default": 0
+        },
+        "211103165205908073": {
+            "id": "211103165205908073",
+            "title": "逗趣小鼠",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_mouse_small__w96_h56_37K.3da03c3.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_mouse.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_mouse.png@f_webp,q_90"
+            },
+            "rank": 100002,
+            "default": 0
+        },
+        "211103165416702981": {
+            "id": "211103165416702981",
+            "title": "迷散灯线",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_purpleline_small__w96_h56_45K.d44f4ed.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_purpleline.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_purpleline.png@f_webp,q_90"
+            },
+            "rank": 100003,
+            "default": 0
+        },
+        "211103165750428060": {
+            "id": "211103165750428060",
+            "title": "流金岁月",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_golden_small__w96_h56_168K.34793f5.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_golden.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_golden.png@f_webp,q_90"
+            },
+            "rank": 100004,
+            "default": 0
+        },
+        "211103170201203540": {
+            "id": "211103170201203540",
+            "title": "羚羊峡谷",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_gorge_small__w96_h56_162K.1150f93.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/wallpaper.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/wallpaper.png@f_webp,q_90"
+            },
+            "rank": 100005,
+            "default": 0
+        },
+        "211103170402657267": {
+            "id": "211103170402657267",
+            "title": "日落海岸",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_sunset.png@f_webp,q_80"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_sunset.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_sunset.png@f_webp,q_90"
+            },
+            "rank": 100006,
+            "default": 0
+        },
+        "211103170614215322": {
+            "id": "211103170614215322",
+            "title": "自由冲浪",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_surfing_small__w96_h56_121K.f1f2195.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_surfing.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_surfing.png@f_webp,q_90"
+            },
+            "rank": 100007,
+            "default": 0
+        },
+        "211103170801639189": {
+            "id": "211103170801639189",
+            "title": "精灵萌宠",
+            "type": "FEATURE",
+            "tag": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/tip_vip_wallpaper__w96_h56_7K.d71d2ee.webp"
+            },
+            "price": 100,
+            "purchased": false,
+            "active": false,
+            "thumbnail": {
+                "src": "https://duerstatic.cdn.bcebos.com/oss/im_wallpaper_cat_small__w96_h56_95K.bfc43c9.webp"
+            },
+            "image": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_cat.png@f_webp,q_90"
+            },
+            "preview": {
+                "src": "https://duerstatic.cdn.bcebos.com/swan/upload/im_wallpaper_cat.png@f_webp,q_90"
+            },
+            "rank": 100008,
+            "default": 0
+        },
+        "221103170801639188": {
+            "id": "221103170801639188",
+            "title": "阳光",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240910/ztbj_cc_bg_heng%402x.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240910/ztbj_cc_bg_heng%402x.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240910/ztbj_cc_bg_heng%402x.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240910/ztbj_cc_bg_shu%402x.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240910/ztbj_cc_bg_shu%402x.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240910/ztbj_cc_bg_shu%402x.webp"
+                }
+            },
+            "rank": 200000,
+            "default": 1,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "221103170801639187": {
+            "id": "221103170801639187",
+            "title": "阳光2",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E9%98%B3%E5%85%89%E6%A9%99-%E6%A8%AA2%402x.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E9%98%B3%E5%85%89%E6%A9%99-%E6%A8%AA2%402x.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E9%98%B3%E5%85%89%E6%A9%99-%E6%A8%AA2%402x.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E9%98%B3%E5%85%89%E6%A9%99-%E7%AB%962%402x.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E9%98%B3%E5%85%89%E6%A9%99-%E7%AB%962%402x.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E9%98%B3%E5%85%89%E6%A9%99-%E7%AB%962%402x.webp"
+                }
+            },
+            "rank": 200001,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "221103170801639186": {
+            "id": "221103170801639186",
+            "title": "阳光3",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E8%8B%8D%E7%BF%A0-%E6%A8%AA%402x.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E8%8B%8D%E7%BF%A0-%E6%A8%AA%402x.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E8%8B%8D%E7%BF%A0-%E6%A8%AA%402x.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E8%8B%8D%E7%BF%A0-%E7%AB%96%402x.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E8%8B%8D%E7%BF%A0-%E7%AB%96%402x.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240923/%E8%8B%8D%E7%BF%A0-%E7%AB%96%402x.webp"
+                }
+            },
+            "rank": 200002,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639189-default": {
+            "id": "221103170801639189",
+            "title": "苍翠",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                }
+            },
+            "rank": 300001,
+            "default": 1,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639189": {
+            "id": "221103170801639189",
+            "title": "苍翠",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                }
+            },
+            "rank": 300001,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639189-yg": {
+            "id": "221103170801639189",
+            "title": "苍翠",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E6%A8%AA%E5%B1%8FBG.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/%E7%AB%96%E5%B1%8FBG.png"
+                }
+            },
+            "rank": 300001,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639189-4K": {
+            "id": "221103170801639189",
+            "title": "苍翠",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/1.%E8%8B%8D%E7%BF%A016_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/1.%E8%8B%8D%E7%BF%A016_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/1.%E8%8B%8D%E7%BF%A016_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/1.%E8%8B%8D%E7%BF%A016_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/1.%E8%8B%8D%E7%BF%A016_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/1.%E8%8B%8D%E7%BF%A016_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300001,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639191": {
+            "id": "221103170801639191",
+            "title": "简约",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6-%E7%AB%96.png"
+                }
+            },
+            "rank": 300003,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639191-yg": {
+            "id": "221103170801639191",
+            "title": "简约",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E7%AE%80%E7%BA%A6-%E7%AB%96.png"
+                }
+            },
+            "rank": 300003,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639191-4K": {
+            "id": "221103170801639191",
+            "title": "简约",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/2.%E7%AE%80%E7%BA%A616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/2.%E7%AE%80%E7%BA%A616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/2.%E7%AE%80%E7%BA%A616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/2.%E7%AE%80%E7%BA%A616_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/2.%E7%AE%80%E7%BA%A616_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/2.%E7%AE%80%E7%BA%A616_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300003,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639192-4K": {
+            "id": "221103170801639192",
+            "title": "攀登",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/3.%E6%94%80%E7%99%BB16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/3.%E6%94%80%E7%99%BB16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/3.%E6%94%80%E7%99%BB16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/3.%E6%94%80%E7%99%BB-16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/3.%E6%94%80%E7%99%BB-16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/3.%E6%94%80%E7%99%BB-16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300004,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639192": {
+            "id": "221103170801639192",
+            "title": "攀登",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%94%80%E7%99%BB.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%94%80%E7%99%BB.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%94%80%E7%99%BB.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%94%80%E7%99%BB-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%94%80%E7%99%BB-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%94%80%E7%99%BB-%E7%AB%96.png"
+                }
+            },
+            "rank": 300004,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639192-yg": {
+            "id": "221103170801639192",
+            "title": "攀登",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "DARK",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%94%80%E7%99%BB.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%94%80%E7%99%BB.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%94%80%E7%99%BB.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%94%80%E7%99%BB-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%94%80%E7%99%BB-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%94%80%E7%99%BB-%E7%AB%96.png"
+                }
+            },
+            "rank": 300004,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639193": {
+            "id": "221103170801639193",
+            "title": "建筑",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%A8%AA%E9%9D%92.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%A8%AA%E9%9D%92.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%A8%AA%E9%9D%92.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%A8%AA%E9%9D%92-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%A8%AA%E9%9D%92-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%A8%AA%E9%9D%92-%E7%AB%96.png"
+                }
+            },
+            "rank": 300005,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639193-yg": {
+            "id": "221103170801639193",
+            "title": "建筑",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%A8%AA%E9%9D%92.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%A8%AA%E9%9D%92.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230104/%E6%A8%AA%E9%9D%92.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%A8%AA%E9%9D%92-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%A8%AA%E9%9D%92-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230105/%E6%A8%AA%E9%9D%92-%E7%AB%96.png"
+                }
+            },
+            "rank": 300005,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639193-4K": {
+            "id": "221103170801639193",
+            "title": "建筑",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/4.%E5%BB%BA%E7%AD%9116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/4.%E5%BB%BA%E7%AD%9116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/4.%E5%BB%BA%E7%AD%9116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/4.%E5%BB%BA%E7%AD%91-16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/4.%E5%BB%BA%E7%AD%91-16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/4.%E5%BB%BA%E7%AD%91-16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300005,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639194-default": {
+            "id": "221103170801639194",
+            "title": "莫兰迪",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                }
+            },
+            "rank": 300006,
+            "default": 1,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639194-4K-default": {
+            "id": "221103170801639194",
+            "title": "莫兰迪",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/5.%E8%8E%AB%E5%85%B0%E8%BF%AA16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/5.%E8%8E%AB%E5%85%B0%E8%BF%AA16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/5.%E8%8E%AB%E5%85%B0%E8%BF%AA16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/5.%E8%8E%AB%E5%85%B0%E8%BF%AA16_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/5.%E8%8E%AB%E5%85%B0%E8%BF%AA16_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/5.%E8%8E%AB%E5%85%B0%E8%BF%AA16_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300006,
+            "default": 1,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639194": {
+            "id": "221103170801639194",
+            "title": "莫兰迪",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                }
+            },
+            "rank": 300006,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639194-yg": {
+            "id": "221103170801639194",
+            "title": "莫兰迪",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E6%A8%AA%E5%B1%8F.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20230206/%E3%80%90%E6%98%A5%E5%8D%8E%E3%80%91%E5%A5%B6%E6%B2%B9-%E7%AB%96%E5%B1%8F.webp"
+                }
+            },
+            "rank": 300006,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "221103170801639195": {
+            "id": "221103170801639195",
+            "title": "峡湾",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300007,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639196": {
+            "id": "221103170801639196",
+            "title": "彩韵",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E5%BD%A9%E9%9F%B5%20-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E5%BD%A9%E9%9F%B5%20-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E5%BD%A9%E9%9F%B5%20-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E5%BD%A9%E9%9F%B5-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E5%BD%A9%E9%9F%B5-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E5%BD%A9%E9%9F%B5-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300008,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639197": {
+            "id": "221103170801639197",
+            "title": "方晶",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%96%B9%E6%99%B6-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%96%B9%E6%99%B6-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%96%B9%E6%99%B6-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%96%B9%E6%99%B6-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%96%B9%E6%99%B6-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%96%B9%E6%99%B6-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300009,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639198": {
+            "id": "221103170801639198",
+            "title": "清流",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%B8%85%E6%B5%81-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%B8%85%E6%B5%81-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%B8%85%E6%B5%81-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%B8%85%E6%B5%81-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%B8%85%E6%B5%81-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E6%B8%85%E6%B5%81-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300010,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639199": {
+            "id": "221103170801639199",
+            "title": "琉璃花",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300011,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639199-default": {
+            "id": "221103170801639199",
+            "title": "琉璃花",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%90%89%E7%92%83%E8%8A%B1-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300011,
+            "default": 1,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639200": {
+            "id": "221103170801639200",
+            "title": "紫洲",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%B4%AB%E6%B4%B2%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%B4%AB%E6%B4%B2%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%B4%AB%E6%B4%B2%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%B4%AB%E6%B4%B2%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%B4%AB%E6%B4%B2%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E7%B4%AB%E6%B4%B2%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300012,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639201": {
+            "id": "221103170801639201",
+            "title": "霓裳",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9C%93%E8%A3%B3-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9C%93%E8%A3%B3-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9C%93%E8%A3%B3-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9C%93%E8%A3%B3-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9C%93%E8%A3%B3-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9C%93%E8%A3%B3-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300013,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639202": {
+            "id": "221103170801639202",
+            "title": "青川",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9D%92%E5%B7%9D-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9D%92%E5%B7%9D-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9D%92%E5%B7%9D-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9D%92%E5%B7%9D-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9D%92%E5%B7%9D-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240125/%E9%9D%92%E5%B7%9D-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300014,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639195_10": {
+            "id": "221103170801639195",
+            "title": "峡湾",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300007,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639195_10-yg": {
+            "id": "221103170801639195",
+            "title": "峡湾",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300007,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "221103170801639195-4K": {
+            "id": "221103170801639195",
+            "title": "峡湾",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/6.%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/6.%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/6.%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/6.%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/6.%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/6.%E5%B3%A1%E6%B9%BE16_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300007,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639196_10": {
+            "id": "221103170801639196",
+            "title": "彩韵",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300008,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639196_10-yg": {
+            "id": "221103170801639196",
+            "title": "彩韵",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300008,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639196-4K": {
+            "id": "221103170801639196",
+            "title": "彩韵",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/7.%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/7.%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/7.%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/7.%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/7.%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/7.%E5%BD%A9%E9%9F%B516_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300008,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639197_10": {
+            "id": "221103170801639197",
+            "title": "方晶",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300009,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639197_10-yg": {
+            "id": "221103170801639197",
+            "title": "方晶",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300009,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639197-4K": {
+            "id": "221103170801639197",
+            "title": "方晶",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/8.%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/8.%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/8.%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/8.%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/8.%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/8.%E6%96%B9%E6%99%B616_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300009,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639198_10": {
+            "id": "221103170801639198",
+            "title": "清流",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300010,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639198_10-yg": {
+            "id": "221103170801639198",
+            "title": "清流",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300010,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639198-4K": {
+            "id": "221103170801639198",
+            "title": "清流",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/9.%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/9.%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/9.%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/9.%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/9.%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/9.%E6%B8%85%E6%B5%8116_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300010,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639199_10": {
+            "id": "221103170801639199",
+            "title": "琉璃花",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300011,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639199_10-yg": {
+            "id": "221103170801639199",
+            "title": "琉璃花",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300011,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "221103170801639199-4K": {
+            "id": "221103170801639199",
+            "title": "琉璃花",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/10.%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/10.%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/10.%E7%90%89%E7%92%83%E8%8A%B1%2016_9-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/10.%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/10.%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/10.%E7%90%89%E7%92%83%E8%8A%B116_9-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300011,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639200_10": {
+            "id": "221103170801639200",
+            "title": "紫洲",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300012,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639200_10-yg": {
+            "id": "221103170801639200",
+            "title": "紫洲",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300012,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "221103170801639200-4K": {
+            "id": "221103170801639200",
+            "title": "紫洲",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/11.%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/11.%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/11.%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/11.%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/11.%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/11.%E7%B4%AB%E6%B4%B216_9%20-%E7%99%BD%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300012,
+            "default": 0,
+            "skinId": "WOMEN_THEME"
+        },
+        "221103170801639201_10": {
+            "id": "221103170801639201",
+            "title": "霓裳",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300013,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639201_10-yg": {
+            "id": "221103170801639201",
+            "title": "霓裳",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300013,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639201-4K": {
+            "id": "221103170801639201",
+            "title": "霓裳",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/12.%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/12.%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/12.%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/12.%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/12.%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/12.%E9%9C%93%E8%A3%B316_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300013,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639202_10": {
+            "id": "221103170801639202",
+            "title": "青川",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300014,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639202_10-yg": {
+            "id": "221103170801639202",
+            "title": "青川",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240207/%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%96.png"
+                }
+            },
+            "rank": 300014,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "221103170801639202-4K": {
+            "id": "221103170801639202",
+            "title": "青川",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/13.%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/13.%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/landscape/13.%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E6%A8%AA4k.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/13.%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/13.%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240613/portrait/13.%E9%9D%92%E5%B7%9D16_9-%E9%BB%91%E5%8D%A1-%E7%AB%964k.webp"
+                }
+            },
+            "rank": 300014,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639203": {
+            "id": "221103170801639203",
+            "title": "星球",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240308/bg_youth_fragment_land_qiuyue2.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240308/bg_youth_fragment_land_qiuyue2.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240308/bg_youth_fragment_land_qiuyue2.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240308/bg_youth_fragment_port_qiuyue2.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240308/bg_youth_fragment_port_qiuyue2.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240308/bg_youth_fragment_port_qiuyue2.webp"
+                }
+            },
+            "rank": 300000,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639204-default": {
+            "id": "221103170801639204",
+            "title": "未来之息",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240314/bg_youth_fragment_land_qiuyue-0.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240314/bg_youth_fragment_land_qiuyue-0.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240314/bg_youth_fragment_land_qiuyue-0.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240314/bg_youth_fragment_port_qiuyue-0.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240314/bg_youth_fragment_port_qiuyue-0.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240314/bg_youth_fragment_port_qiuyue-0.webp"
+                }
+            },
+            "rank": 299999,
+            "default": 1,
+            "skinId": "NORMAL_THEME"
+        },
+        "221103170801639205": {
+            "id": "221103170801639205",
+            "title": "梦之路",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240423/%E6%A2%A6%E4%B9%8B%E8%B7%AF-%E6%A8%AA.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240423/%E6%A2%A6%E4%B9%8B%E8%B7%AF-%E6%A8%AA.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240423/%E6%A2%A6%E4%B9%8B%E8%B7%AF-%E6%A8%AA.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240423/%E6%A2%A6%E4%B9%8B%E8%B7%AF-%E7%AB%96.webp"
+                },
+                "image": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240423/%E6%A2%A6%E4%B9%8B%E8%B7%AF-%E7%AB%96.webp"
+                },
+                "preview": {
+                    "src": "https://duerstatic.cdn.bcebos.com/wallpaper/20240423/%E6%A2%A6%E4%B9%8B%E8%B7%AF-%E7%AB%96.webp"
+                }
+            },
+            "rank": 300015,
+            "default": 0,
+            "skinId": "NORMAL_THEME"
+        },
+        "WOMEN_THEME_YG": {
+            "skinId": "WOMEN_THEME",
+            "skinZipUrl": "https://duerstatic.cdn.bcebos.com/wallpaper/20240926/WOMEN_THEME-0-0.zip",
+            "skinZipMd5": "9c7773b617f49ace8dea19169ae56c5d"
+        },
+        "NORMAL_THEME_YG": {
+            "skinId": "NORMAL_THEME",
+            "skinZipUrl": "https://duerstatic.cdn.bcebos.com/wallpaper/20240926/NORMAL_THEME-1-0.zip",
+            "skinZipMd5": "54014075a0be7f68d7c9c11b35af39f2"
+        },
+        "NORMAL_THEME": {
+            "skinId": "NORMAL_THEME",
+            "skinZipUrl": "https://duerstatic.cdn.bcebos.com/wallpaper/20240401/NORMAL_THEME-1.zip",
+            "skinZipMd5": "e258b2ddb7377f656909af1640d28785"
+        },
+        "WOMEN_THEME": {
+            "skinId": "WOMEN_THEME",
+            "skinZipUrl": "https://duerstatic.cdn.bcebos.com/wallpaper/20240401/WOMEN_THEME-0.zip",
+            "skinZipMd5": "d1c8eda85899e213db7e1b45e41d7dc8"
+        },
+        "1730443596950": {
+            "id": "1730443596950",
+            "title": "阳光",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/0c3bff47ff924008042c4f176c3e5d24.webp"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/0c3bff47ff924008042c4f176c3e5d24.webp"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/0c3bff47ff924008042c4f176c3e5d24.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/c1cf98e2f63a34d4f07df33ef4617a16.webp"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/c1cf98e2f63a34d4f07df33ef4617a16.webp"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/c1cf98e2f63a34d4f07df33ef4617a16.webp"
+                }
+            },
+            "rank": 1,
+            "default": 1,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1730444649840": {
+            "id": "1730444649840",
+            "title": "感恩",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/c028f13adff297cc9020db6673227d82.webp"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/c028f13adff297cc9020db6673227d82.webp"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/c028f13adff297cc9020db6673227d82.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/31f85e170ccce4da3d2c2537adac3cb3.webp"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/31f85e170ccce4da3d2c2537adac3cb3.webp"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/31f85e170ccce4da3d2c2537adac3cb3.webp"
+                }
+            },
+            "rank": 2,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1730444678903": {
+            "id": "1730444678903",
+            "title": "希望",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/9737effa4af3233b2cf4d1d98b1ef9af.webp"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/9737effa4af3233b2cf4d1d98b1ef9af.webp"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/9737effa4af3233b2cf4d1d98b1ef9af.webp"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/7269d9c9cc0c2f1193508e2a8ba0877b.webp"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/7269d9c9cc0c2f1193508e2a8ba0877b.webp"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-11-01/7269d9c9cc0c2f1193508e2a8ba0877b.webp"
+                }
+            },
+            "rank": 3,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "1730444107168": {
+            "id": "1730444107168",
+            "title": "阳光",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/436c5e69ae08c71d11f8d48250ea1d49.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/436c5e69ae08c71d11f8d48250ea1d49.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/436c5e69ae08c71d11f8d48250ea1d49.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/786b12bde8e0ebc0508a032960e40410.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/786b12bde8e0ebc0508a032960e40410.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/786b12bde8e0ebc0508a032960e40410.png"
+                }
+            },
+            "rank": 3,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1730431902321": {
+            "id": "1730431902321",
+            "title": "大地",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-27/f41544e2fa3eaec42699f48d9b0837bb.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-27/f41544e2fa3eaec42699f48d9b0837bb.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-27/f41544e2fa3eaec42699f48d9b0837bb.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-27/0167bb19f6181cc53034f833ee4a627a.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-27/0167bb19f6181cc53034f833ee4a627a.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-27/0167bb19f6181cc53034f833ee4a627a.png"
+                }
+            },
+            "rank": 2,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "1730432012990": {
+            "id": "1730432012990",
+            "title": "希望",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/618d20093e665acdd92cbb78bc031d4b.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/618d20093e665acdd92cbb78bc031d4b.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/618d20093e665acdd92cbb78bc031d4b.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/7e707d63c099dbf346ed2fb7ef0dbdb9.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/7e707d63c099dbf346ed2fb7ef0dbdb9.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/7e707d63c099dbf346ed2fb7ef0dbdb9.png"
+                }
+            },
+            "rank": 5,
+            "default": 0,
+            "skinId": "NORMAL_THEME_YG"
+        },
+        "1735547402633": {
+            "id": "1735547402633",
+            "title": "感恩",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/6ca13b27227d4bb15ce96a00227da739.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/6ca13b27227d4bb15ce96a00227da739.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/6ca13b27227d4bb15ce96a00227da739.png"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/050e5af25dbfef2370df26ffacfba351.png"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/050e5af25dbfef2370df26ffacfba351.png"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2024-12-30/050e5af25dbfef2370df26ffacfba351.png"
+                }
+            },
+            "rank": 6,
+            "default": 1,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1736243153158": {
+            "id": "1736243153158",
+            "title": "浴火",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-07/6f252181ac42e8f48f94a1438b8b3d70.jpeg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-07/6f252181ac42e8f48f94a1438b8b3d70.jpeg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-07/6f252181ac42e8f48f94a1438b8b3d70.jpeg"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-07/3684926e8572976b6cc18c0844460f25.jpeg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-07/3684926e8572976b6cc18c0844460f25.jpeg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-07/3684926e8572976b6cc18c0844460f25.jpeg"
+                }
+            },
+            "rank": 2,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1736489592631": {
+            "id": "1736489592631",
+            "title": "淡然",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/202803b076e1e1d8eeb47a1e18dd2687.jpg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/202803b076e1e1d8eeb47a1e18dd2687.jpg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/202803b076e1e1d8eeb47a1e18dd2687.jpg"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/2670d51f7d61cd9e19276abcedb66555.jpeg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/2670d51f7d61cd9e19276abcedb66555.jpeg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/2670d51f7d61cd9e19276abcedb66555.jpeg"
+                }
+            },
+            "rank": 1,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1736498749318": {
+            "id": "1736498749318",
+            "title": "未央",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/73b5fe3d35dd3d688f61b22274455818.jpeg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/73b5fe3d35dd3d688f61b22274455818.jpeg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/73b5fe3d35dd3d688f61b22274455818.jpeg"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/1489cc5fcc487e0d523f0b557c82cc06.jpeg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/1489cc5fcc487e0d523f0b557c82cc06.jpeg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/1489cc5fcc487e0d523f0b557c82cc06.jpeg"
+                }
+            },
+            "rank": 4,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        },
+        "1736507043301": {
+            "id": "1736507043301",
+            "title": "新生",
+            "type": "PAL_FEATURE",
+            "active": false,
+            "purchased": true,
+            "colorFamily": "LIGHT",
+            "landscape": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/8298aaae69a883eee1c424d32c31dbfe.jpg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/8298aaae69a883eee1c424d32c31dbfe.jpg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/8298aaae69a883eee1c424d32c31dbfe.jpg"
+                }
+            },
+            "portrait": {
+                "thumbnail": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/03d91dd8ba650edf5277cc6376fc7b27.jpg"
+                },
+                "image": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/03d91dd8ba650edf5277cc6376fc7b27.jpg"
+                },
+                "preview": {
+                    "src": "https://dumi-dueros-bj-tob.cdn.bcebos.com/2025-01-10/03d91dd8ba650edf5277cc6376fc7b27.jpg"
+                }
+            },
+            "rank": 7,
+            "default": 0,
+            "skinId": "WOMEN_THEME_YG"
+        }
+    }
+}

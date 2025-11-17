@@ -1,0 +1,888 @@
+{
+    "product_list_speaker": [
+        {
+            "clientName": "小度智能音箱乐享版",
+            "appid": "dmB79A182C1292DD44",
+            "clientId": "wgwhD8EeKUno29k0rLcbyhzr0EgNyO1x",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Play",
+            "appid": "dm17016374F4EBF852",
+            "clientId": "Gz51xFcaKxBbUz409VF3qICZ62Vdr7Ok",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Play（移动版）",
+            "appid": "dm58083E5C5F01B5B2",
+            "clientId": "ReLNKEABQyNqRKCwtGHmmFRWktuqySmp",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Play（电信版）",
+            "appid": "dm49F48EC114DC4CF3",
+            "clientId": "VLGyGt6p09kjNWiX3eoR2yvgmLcIgBPd",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Play（广电版）",
+            "appid": "dmF2A4ECB705F60D3C",
+            "clientId": "yZz6GeOEiW2TkHSlEKfjCdVb0LH4w1fs",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能早教机",
+            "appid": "dmDE07C450FB961B72",
+            "clientId": "m7zKtNZi4pZF7iQG3EPx4Pmx4b5bd7ao",
+            "suffix": "space"
+        },
+        {
+            "clientName": "大金刚2代酒店版",
+            "appid": "dm2BF435659CB5B5B4",
+            "clientId": "GFyePfb1oQ1FU5d4BKXSzbL5cFlEXROg",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱大金刚",
+            "appid": "dm28A782CBFB84EBF0",
+            "clientId": "CHDVNR0rB6upg4xyVMKedKaKSjUzUXcF",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱大金刚",
+            "appid": "dm20C33BB8106E11BA",
+            "clientId": "9P0TRbyIWImARX1bRnlTTZNXs7gOjR8V",
+            "suffix": "space"
+        },
+        {
+            "clientName": "大金刚酒店版",
+            "appid": "dmD5590E34D4D4CCE8",
+            "clientId": "w7Ga1syYgUW9ayMEyOqXhGLcm6mN2w7U",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱1S",
+            "appid": "dmCED4855B8449A354",
+            "clientId": "NSbwR3VsGW08dQ1jm57Kych8jeAHf2nT",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱",
+            "appid": "dmC983500B0350C3AC",
+            "clientId": "bvxRMNs66IGbkIv0miseK7jDoGUGzMKp",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱1S",
+            "appid": "dmAB6299C9325AB02E",
+            "clientId": "uVn6CGaGoM9m2LnGawqYL9H3sZVQVF2g",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱（四川电信版）",
+            "appid": "dmE43B489A53FCA4C3",
+            "clientId": "3rn9VNVbqByEgZNmm8G5HEdL9cyR6qju",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱（联通版）",
+            "appid": "dmA1D4BA0CB0A19BED",
+            "clientId": "DIrGQ4yBBbHE7ZHhUDyQjOEY6LuYLUMa",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱（移动版）",
+            "appid": "dm6B0E2F0EB119859B",
+            "clientId": "FXp8OIsanQ8DnqTjG9HxyStfhntiO3Cl",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱（中国电信版）",
+            "appid": "dm48BB0F88EA95AB70",
+            "clientId": "wBNGL7DZwmZBnsOt77bsALUYoHPgDzvR",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱（广电版）",
+            "appid": "dm0875C6A49D76C2AB",
+            "clientId": "trpvEhRqWLa5GHBCVL73ksmlaf1f3voj",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Pro",
+            "appid": "dm82A220FA8FD12ED6",
+            "clientId": "D4Hq9Q5cXtkNGHOVzudbr8Ki5R7e6w7r",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Pro（四川电信版）",
+            "appid": "dm74285F4C33E1F0FD",
+            "clientId": "6meR4AiUEyXvE9RsswfOaMh4uG2m5qx3",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度音箱-酒店定制版",
+            "appid": "dm79B774A05B840BA3",
+            "clientId": "mvve5nkvQI5qHGU5pIzzyHmyX4pBfvUB",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Pro（移动版）",
+            "appid": "dm528571E56463808C",
+            "clientId": "oZZoenjDGFWGW66RzLWU0Gd91LsXGR8X",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Pro（中国电信版）",
+            "appid": "dmF12415D0F85323CB",
+            "clientId": "VLaQoy0Up5DXeDNtrEEqgmfQs0HdgalO",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱Pro（联通版）",
+            "appid": "dm009547DA9C0AC9AD",
+            "clientId": "4ueLY2vnCpW63ozvGQZCcLjMptT4e7ab",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱旗舰版",
+            "appid": "dm6191A02F6E33CEF5",
+            "clientId": "ba1S5aiUs2sTGazQ6BOqdNxNyg6rwEEt",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2红外版",
+            "appid": "dm697C6FAC8496A8F6",
+            "clientId": "A8NfbPcTOOm4T1HsM2pGlP7FuGUaQtuE",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2经典版",
+            "appid": "dmC934369F7158BBE4",
+            "clientId": "Wy8fY7iVE57VVBGgkXHllB9QCVCb0jAL",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2经典版（联通版）",
+            "appid": "dm12E2D2D499355366",
+            "clientId": "CNAXcRKV5YryFzSoK5kjCAzGs3yDvfE4",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2红外版（广电版）",
+            "appid": "dm097A1975A14AD875",
+            "clientId": "wtkiaTumzUbd9uhBZEerwvaLAnrksCjK",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱大金刚",
+            "appid": "dm29544F19652A2D86",
+            "clientId": "gOVCldYeGC7qyZki1VG13kUT7hCnVaLb",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱旗舰版",
+            "appid": "dm10854AA5B876BA51",
+            "clientId": "THVw8wsKRm42pyqW4z2F6FfBQCWx9fzv",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2红外版",
+            "appid": "dm860F40B0280C7DCF",
+            "clientId": "ez76GP7CcnIOjcxpgMBjh1r1fsEqZ8aO",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2经典版",
+            "appid": "dm5A43407214D7CD88",
+            "clientId": "pewhRVcWtAB68lxUtSqVaBYalFy3exdk",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2红外版（联通版）",
+            "appid": "dmF1D114BD2A0421DA",
+            "clientId": "0ZGzIs5H2BylaqI1HFeEcAhTz9ggSju6",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2红外版（广电版）",
+            "appid": "dm28B25304B79D5DE2",
+            "clientId": "XFUETEcN18Ga0QyQeEBKZM7XlrlhqFtX",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度语音智能闹钟",
+            "appid": "dmEDA9258F21AF2A65",
+            "clientId": "i3AyT6QQkaBLjKlxFnUPSfyAs3XGtdHz",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度语音智能闹钟Pro",
+            "appid": "dm0C38D2528F7D6396",
+            "clientId": "1VNcvhqfHOKuHzMC00HzVZd2TKRuxSw1",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱旗舰版",
+            "appid": "dm7D5DFF6F77C744A2",
+            "clientId": "YWboGERMagyzSYN8KNLbgAih8LdId0UZ",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2红外版",
+            "appid": "dm0C8038E7567CCA63",
+            "clientId": "ZScDHFQpr93vQ32YOffwqrwlxNeD8MZP",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度智能音箱2经典版",
+            "appid": "dm4955FBECF49CAB83",
+            "clientId": "5PtNlk8RgvolDRj0M4MmYcRjeFUywdgK",
+            "suffix": "space"
+        },
+        {
+            "clientName": "小度音箱大金刚日本版",
+            "appid": "dm639B71F08F7627A8",
+            "clientId": "f2k8fIBd1iE2bLj7a2WKI3bucGaI0Rq5",
+            "suffix": "space"
+        }
+    ],
+    "product_list_mirror": [
+        {
+            "clientId": "wz92inzXdjPIBwOZ4B94lTiAYcmzGQof",
+            "clientName": "小度智能镜",
+            "appid": "dm9BC6893BEB2D0953",
+            "suffix": ".coco .enjoyfree .laiku .store space"
+        },
+        {
+            "clientId": "wkoM9eXxkLeeTTCB4icORdViEhkj1nnn",
+            "clientName": "小度智能镜mini",
+            "appid": "dmC787D6C051059144",
+            "suffix": ".coco .enjoyfree .gujia .laiku .store space"
+        },
+        {
+            "clientId": "FBsgZcPEnstgBNhwbWGLSt6PxQbXdQeY",
+            "clientName": "小度智能镜云鉴",
+            "appid": "dm4A75426CDB2C36E8",
+            "suffix": ".enjoyfree space"
+        }
+    ],
+    "product_list_edu": [
+        {
+            "clientId": "TojHGhYfaZqyc1oWxmcvLTLBGGDScO5t",
+            "clientName": "小度教育平板XPS15E",
+            "appid": "dm1B816FB3F5A52A1D",
+            "suffix": "space"
+        },
+        {
+            "clientId": "LXZkReieXpoUDhHhxV4MZGmxtvOmsVOG",
+            "clientName": "小度教育平板梧桐",
+            "appid": "dm82F08D274CCF2466",
+            "suffix": "space"
+        },
+        {
+            "clientId": "KslFH5WXC4fZiB5pq7OZUmgZOSuwFqzc",
+            "clientName": "小度教育平板XP10",
+            "appid": "dm69B6CB42B9748B49",
+            "suffix": "space"
+        }
+    ],
+    "product_list_tiantian": [
+        {
+            "clientId": "1vRaeg00xa2CNjOYVkj6EYQYIBlac1HP",
+            "clientName": "小度在家春华",
+            "appid": "dm2C59A35C402824A7",
+            "suffix": ".speakermode space"
+        },
+        {
+            "clientId": "YW079dtfuBKGkjL4XHBjH8rrtmgeffia",
+            "clientName": "小度在家春华长续航版",
+            "appid": "dmB05E0AE2D177AF94",
+            "suffix": ".speakermode space"
+        },
+        {
+            "clientId": "W33cpL9DatfUPfyGfsfvsLXqsfytGfqi",
+            "clientName": "小度在家春晓",
+            "appid": "dm413F699FD2A5D12C",
+            "suffix": ".speakermode space"
+        },
+        {
+            "clientId": "t221nsWw1jL1MfPtNpOS4t2GG4kjFPTh",
+            "clientName": "小度在家春晓2",
+            "appid": "dm68B1348B5821C028",
+            "suffix": ".speakermode space"
+        },
+        {
+            "clientId": "edWVK3jqmPYdsmjdbeFn84wH7f531Xuu",
+            "clientName": "小度在家春雨",
+            "appid": "dmA948B051CA6D2082",
+            "suffix": ".hndx .jsdx .speakermode .zjdx space"
+        },
+        {
+            "clientId": "yRKnGD3m3B2qdbIW7RZGkkGXCO26Iicz",
+            "clientName": "小度在家秋月",
+            "appid": "dmE6BA0D901067F69D",
+            "suffix": ".enable_focus_control .speakermode space"
+        },
+        {
+            "clientId": "jj2B9tMFZTqppUARrNowaV0cLnZDiNqO",
+            "clientName": "小度在家春晖",
+            "appid": "dmF43DBB748FC09A21",
+            "suffix": ".speakermode .studymode space"
+        },
+        {
+            "clientId": "3gf5vxXLLQzAdNbThmIXJTLvapIO8NwY",
+            "clientName": "小度在家春华LG长续航版",
+            "appid": "dmB02DA4169E3A22C5",
+            "suffix": ".speakermode space"
+        },
+        {
+            "clientId": "vXDuWxH1M529alDaKiMI2YwTTs3uBB0Q",
+            "clientName": "小度在家春露",
+            "appid": "dm45731678E217D85C",
+            "suffix": "space"
+        },
+        {
+            "clientId": "orCT02JyEIYPy8Y1hg3qS4RNbXMTwCWl",
+            "clientName": "小度在家春晖Lite",
+            "appid": "dm215AD94F35A98424",
+            "suffix": "space"
+        }
+    ],
+    "product_list": [
+        {
+            "clientId": "cllsShhjtFNwPDTpGkUhIVAOV7Dc8BtD",
+            "clientName": "小度在家1代",
+            "appid": "dmDC7C388CAE1EF843",
+            "suffix": "_CM145 _cm _ct _szyd space"
+        },
+        {
+            "clientId": "lNwEAEASbln5FhNTs7A8oDGW3TlQ2khy",
+            "clientName": "小度在家1s",
+            "appid": "dmE33D6D48A0E0E3EF",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "4oiGogWru1kYMcxOVRlj12XiL00oPYVz",
+            "clientName": "小度在家1c_WIFI",
+            "appid": "dm57CE54274DBC961B",
+            "suffix": ".fhy _szyd space"
+        },
+        {
+            "clientId": "3CdfjbQfVG1k04X8cgHKj183uE1PSece",
+            "clientName": "小度在家1C_4G",
+            "appid": "dm98E73155C22E60AF",
+            "suffix": ".fhy _cm _ct _ct_njdx _cu space"
+        },
+        {
+            "clientId": "Co1GenzZs7F44IrGO1nvLwN3Cu2NYpMl",
+            "clientName": "小度在家1Cwifi联通版",
+            "appid": "dmB6A9270EC01C552E",
+            "suffix": "space"
+        },
+        {
+            "clientId": "KeNi6LYlCOHI9D5KtynfaBV3qREMdOo3",
+            "clientName": "小度在家1Cwifi移动版",
+            "appid": "dm24994249754B0E21",
+            "suffix": ".bjyd _szyd space"
+        },
+        {
+            "clientId": "xQn6ApUcZZ77pP9gMLZwuHB0uujFXHst",
+            "clientName": "小度在家1Cwifi电信版",
+            "appid": "dm2617D9290B5EE728",
+            "suffix": "_njdx space"
+        },
+        {
+            "clientId": "SpPIYGStbPEfQzaPUlGR2dZeoRtvUynF",
+            "clientName": "小度在家1L",
+            "appid": "dm6E310B749E4D80D8",
+            "suffix": "space"
+        },
+        {
+            "clientId": "vgO5fnsQ8YtDP4vDK4Ff5YbS2D6RrkK2",
+            "clientName": "小度在家1A",
+            "appid": "dmD4E55228A95E42E1",
+            "suffix": "_gugong _yiliao space"
+        },
+        {
+            "clientId": "65s5aomn6IGGzA2Pt2LvuPS3MI1nRijl",
+            "clientName": "小度在家1X",
+            "appid": "dmA537FA4D59ACDF7C",
+            "suffix": ".biguiyuan .daily .edu .fhy .fhy_test .guangdian .pension .yiliao .yiliao_xiaoqiao space"
+        },
+        {
+            "clientId": "B29aDFQIuuPUr8Yqde5ABDMoUPUHvCHC",
+            "clientName": "小度在家1X联通版",
+            "appid": "dm0E66BDF305125292",
+            "suffix": ".fhy .henanlt .jiangsult .pension .yiliao space"
+        },
+        {
+            "clientId": "o7csD9GRPDD1jIhqfpnx8RchrH7wKuaP",
+            "clientName": "小度在家1X电信版",
+            "appid": "dm12DBB98B4CABFC08",
+            "suffix": ".fhy .pension .shdx _njdx _njdx.gxdx _njdx.jsdx _njdx.nxdx _njdx.pension _njdx.shdx space"
+        },
+        {
+            "clientId": "X6PMvKQkv8Fk4KWLWtneW7NZlFjaFzXb",
+            "clientName": "小度在家1X移动版",
+            "appid": "dmF4DB86392284AA0D",
+            "suffix": ".bjyd .fhy .hebeiyd .henanyd .henanydnew .jsyd .nxyd .pension .sdyd .shyd .xjyd .yiliao .ynyd .zjyd _sddz space"
+        },
+        {
+            "clientId": "MmqxGSgEGDLOkuW21t6qPDlBvDVtM3sG",
+            "clientName": "小度在家1B",
+            "appid": "dm5A0246CCBDF3DE50",
+            "suffix": ".fhy .guangdian .pension space"
+        },
+        {
+            "clientId": "CWpGGuLKCSAqrat2BoGaoZxmpspMUB2p",
+            "clientName": "小度在家1B联通版",
+            "appid": "dmAC6F4F8A2CCEBEC6",
+            "suffix": "space"
+        },
+        {
+            "clientId": "CvdXSkxYSvmdQpmgRB0IR9bCD8ymybah",
+            "clientName": "小度在家1B电信版",
+            "appid": "dm979DF997AFEA3455",
+            "suffix": ".fhy .shdx _njdx _njdx.shdx _njdx.xjdx _sddx space"
+        },
+        {
+            "clientId": "L3GfrIT3NoldU9Hu5k3TU3y47HVOQBCz",
+            "clientName": "小度在家1B移动版",
+            "appid": "dmE3A1062B0A0035B5",
+            "suffix": ".bjyd .fhy .henanydnew .pension .sdyd .ynyd space"
+        },
+        {
+            "clientId": "CSEqGdHaifBP7d5prY6MNF7qGfg9zD8V",
+            "clientName": "小度在家miniA",
+            "appid": "dm2E947E22868EDDFB",
+            "suffix": ".fhy space"
+        },
+        {
+            "clientId": "EC7RoRs1I4OQrzLT9Cce7lXkthZu0Iaq",
+            "clientName": "小度在家miniB",
+            "appid": "dm55030D40C1E10BF2",
+            "suffix": ".biguiyuan .fhy space"
+        },
+        {
+            "clientId": "UbKHQveGf1VoQmB0jLEFFO8KgPOeNDMl",
+            "clientName": "小度在家miniB移动版",
+            "appid": "dmA371C7B24DD87352",
+            "suffix": ".jsyd .pension .ynyd .zjyd space"
+        },
+        {
+            "clientId": "DpZoVTfLOl4LwbHe0Ethgz2SqTRziMbu",
+            "clientName": "小度在家miniB联通版",
+            "appid": "dm48FA49B253649FF1",
+            "suffix": ".guangdonglt space"
+        },
+        {
+            "clientId": "QFIRbxWAlmtmHY1e6cIIqabIZ1U53pBL",
+            "clientName": "小度在家miniB电信版",
+            "appid": "dm54E553BFD65C0C6C",
+            "suffix": ".shdx _njdx _njdx.shdx space"
+        },
+        {
+            "clientId": "l9oRnhBmFS8iEFBa6kiai6RIazGQGPQn",
+            "clientName": "X8儿童版",
+            "appid": "dm319D5348D735F67E",
+            "suffix": "space"
+        },
+        {
+            "clientId": "ss6GPmrwGT9xlvgsP406hg65K1emQ7sg",
+            "clientName": "小度在家X10_B公开版",
+            "appid": "dmD71360A86E472E1C",
+            "suffix": ".fhy .guangdian .pension _njdx.pension _x10ag space"
+        },
+        {
+            "clientId": "4rOkqojsWuCwvZdPRBl2crcXB4lvW0cg",
+            "clientName": "小度在家X10_B电信版",
+            "appid": "dm1D126A3D51ABD54C",
+            "suffix": ".pension _njdx _njdx.pension space"
+        },
+        {
+            "clientId": "uk2QuN6jubGUnbw6G8HMZrI2OaI4t1NR",
+            "clientName": "小度在家X10_B联通版",
+            "appid": "dm02545174A79B65F7",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "NKfBu1caQPw4oKjUKQPWwMOBYs9VZwKQ",
+            "clientName": "小度在家X10_B移动版",
+            "appid": "dm1D9CF0FAC7548254",
+            "suffix": ".henanyd .pension .shyd .zjyd space"
+        },
+        {
+            "clientId": "8RvOIBdfTGlSKLpPIxBTAfBuix0fujF3",
+            "clientName": "小度在家X7A",
+            "appid": "dm4E04276D3D6B0E17",
+            "suffix": ".fhy .pension .pension_common space"
+        },
+        {
+            "clientId": "puvUyAZHyWaZR3wlWVhKGyEh7iqjWNdA",
+            "clientName": "小度在家X7B",
+            "appid": "dm113EC22CAF9A6E14",
+            "suffix": ".fhy .pension .pension_common space"
+        },
+        {
+            "clientId": "gcqbGHMOXx3xptLLZCidHxIKRk7fnqcp",
+            "clientName": "小度在家X7B移动版",
+            "appid": "dm8C4FCD49AACBF3E1",
+            "suffix": ".ahyd .cqyd .fhy .gdyd .gsyd .hebeiyd .henanyd .henanydnew .jlyd .jsyd .jxyd .nxyd .pension .scyd .sdyd .shyd .sxyd .sxzq .zjyd _sddz space"
+        },
+        {
+            "clientId": "LV1u0crryqE1SBOG4qBIvDotZXY9hTnG",
+            "clientName": "小度在家X7B联通版",
+            "appid": "dmD122534CFA265441",
+            "suffix": ".fhy .jiangsult .pension space"
+        },
+        {
+            "clientId": "GYS9EnnW2N2Rhn5waNXBAfWchrCnhrxC",
+            "clientName": "小度在家X7B电信版",
+            "appid": "dm7AC0EB471EFBDB19",
+            "suffix": ".fhy _njdx _njdx.fhy _njdx.fjdx _njdx.gxdx _njdx.jsdx _njdx.jxdx _njdx.nxdx _njdx.pension _njdx.qhdx _njdx.xjdx _njdx_cloud space"
+        },
+        {
+            "clientId": "gZG8taAoLmRhSReVNYG7AeLGzHPTbBRe",
+            "clientName": "小度在家T10",
+            "appid": "dm1684B09E65141422",
+            "suffix": ".daily .fhy .pension .yiliao space"
+        },
+        {
+            "clientId": "SHu1ZXN8yT9ZKkBtyjLwYLNXNPIaZZM4",
+            "clientName": "小度在家T8",
+            "appid": "dmBE671FFBA8EE0F6E",
+            "suffix": "space"
+        },
+        {
+            "clientId": "Qewy3RKzg8WN76rszeYq0p6TIoB3XGSG",
+            "clientName": "小度在家X8S",
+            "appid": "dm7C2FB2AC570921A3",
+            "suffix": ".elder .fhy .pension .yiliao space"
+        },
+        {
+            "clientId": "IrULaYxlpPvHZu6efrNL4qGXpMlOMTgr",
+            "clientName": "小度在家X5S",
+            "appid": "dm2A7DEBCE78EF24A8",
+            "suffix": ".fhy space"
+        },
+        {
+            "clientId": "V2ncAojV4Pu5iZbuUecks01xfXbMgmgi",
+            "clientName": "小度在家X6Pro公开版",
+            "appid": "dm10147F6BCD05BEE6",
+            "suffix": "space"
+        },
+        {
+            "clientId": "QqDS1wiSQAXfuoVabhqmamxtF5ms77jx",
+            "clientName": "小度在家X6Pro移动版",
+            "appid": "dmF6E29EB9C07C6682",
+            "suffix": "space"
+        },
+        {
+            "clientId": "6UTpww8whKQ8vibo55GKC1Xk5NICvzA5",
+            "clientName": "小度在家X6Pro电信版",
+            "appid": "dm7D36A28A6A6CC2FF",
+            "suffix": ".pension _njdx _njdx.jsdx _njdx.nxdx _njdx.pension _njdx.xjdx space"
+        },
+        {
+            "clientId": "PuemkeCxLZ9ukb2A9qWVMXYGm3RS6tk1",
+            "clientName": "小度在家X6Pro联通版",
+            "appid": "dm10D7C6BC9A064E93",
+            "suffix": "space"
+        },
+        {
+            "clientId": "0uAd3O4Q9HjHbDL2bmd5jubLiAnkg3r1",
+            "clientName": "小度在家2Sm公开版",
+            "appid": "dm261011C77681ED2D",
+            "suffix": ".pension .pension_common space"
+        },
+        {
+            "clientId": "t1xvAVyPPaGNQkeLsoDxTU6GK041YviI",
+            "clientName": "小度在家2Sm移动版",
+            "appid": "dm2D4957D188EB6BD1",
+            "suffix": ".ahyd .cqyd .fhy .gdyd .gzyd .hebeiyd .henanyd .henanydnew .jlyd .jsyd .jxyd .lnyd .nxyd .pension .scyd .sdyd .shanxiyd .sxmg .sxyd .sxzq .xjyd .zjyd _sddz _sddz.cqyd _sddz.gzyd _sddz.jlyd _sddz.jsyd _sddz.jxyd _sddz.lnyd _sddz.nxyd _sddz.scyd _sddz.sdyd _sddz.shanxiyd _sddz.xjyd _sddz.zjyd space"
+        },
+        {
+            "clientId": "lZGbBjRgZmXf5RlGZGEVuOzqWDBitLHc",
+            "clientName": "小度在家2Sm联通版",
+            "appid": "dm08EB5D8CF99F955F",
+            "suffix": ".guangdonglt .hebeilt .henanlt .jiangsult .pension .shanxilt space"
+        },
+        {
+            "clientId": "0hzDHVtoLDrzRYqe0XTaqB62Hp30GMcE",
+            "clientName": "小度在家2Sm电信版",
+            "appid": "dmD60ECB35A4D6E8AD",
+            "suffix": ".fhy .pension _njdx _njdx.fhy _njdx.fjdx _njdx.gxdx _njdx.hunandx _njdx.jsdx _njdx.nxdx _njdx.pension _njdx.qhdx _njdx.shaanxidx _njdx.xjdx _njdx.yinhedx _njdx.yndx _scdx space"
+        },
+        {
+            "clientId": "w0xc01Wzr5BwWPoHAZOXQqg2PdaWZ55W",
+            "clientName": "小度在家X8广电版",
+            "appid": "dm2271BE3669701510",
+            "suffix": ".bjgd .hunangd .jsgd .scgd .shandonggd .shanxigd .szgd .zhejianggd space"
+        },
+        {
+            "clientId": "HcfjsqCaef9ZC1mKAEc4VubuMsTb04yy",
+            "clientName": "小度在家H6",
+            "appid": "dm9FEB597E4636492F",
+            "suffix": ".jsgd space"
+        },
+        {
+            "clientId": "E5q9YAg2KWkaPm3B4g0uXI74lD9p4VRc",
+            "clientName": "小度在家H6电信版",
+            "appid": "dm4F36B8166CDB01AC",
+            "suffix": "_njdx _njdx.jsdx _njdx.nxdx _njdx.xjdx space"
+        },
+        {
+            "clientId": "45TKfGueYS9A3W0OMz6zT9eTjQlHBQ5V",
+            "clientName": "小度在家H6移动版",
+            "appid": "dm993223FE68824BE4",
+            "suffix": ".tjyd space"
+        },
+        {
+            "clientId": "aINW15lF1HaPHA43ZjcAY6VmPfCPO3ro",
+            "clientName": "小度在家H6联通版",
+            "appid": "dm52E0DC448F602463",
+            "suffix": ".demo .guangdonglt .henanlt .shandonglt space"
+        },
+        {
+            "clientId": "USR5FKq2yDGWda7VYton7YliE4qlUhej",
+            "clientName": "小度在家H8",
+            "appid": "dm5734804F5A87909F",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "UMpdlYLDNHTKaBBzBlRRvgtNCuvUK5MU",
+            "clientName": "小度在家X8Slite",
+            "appid": "dm35EFB12D7A6C9D96",
+            "suffix": "space"
+        },
+        {
+            "clientId": "KjaQq7T1GutASAggbpKAxojt8zFGQIhf",
+            "clientName": "小度在家H9",
+            "appid": "dm980A9D6C3CE1AEDC",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "719u1RfGn6gZLXVpj6GUEpFnoyTxWGYK",
+            "clientName": "小度在家X10AG",
+            "appid": "dm500F187B74E14405",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "IChEi8YWbTknN2XfhNUWt7tlwQNYwNd7",
+            "clientName": "小度在家X9",
+            "appid": "dmC758F8A4AE824525",
+            "suffix": ".pension .pension_common space"
+        },
+        {
+            "clientId": "wHNG8EjIVqEjgmPmf4304bCNZRjxbIvn",
+            "clientName": "小度在家C7A",
+            "appid": "dm193F5DCACBBD944C",
+            "suffix": "space"
+        },
+        {
+            "clientId": "v7VVEP30O7dyXiOE0YqQCP8kMTYsfB6R",
+            "clientName": "小度智能屏9C移动版",
+            "appid": "dmE01667B1D8631AC2",
+            "suffix": ".gdyd .hebeiyd _sddz space"
+        },
+        {
+            "clientId": "KQ70SqzAR3TyPXIAIjKqOuwd8YVnS43g",
+            "clientName": "小度智能屏9C联通版",
+            "appid": "dmD89DEAFDF411BC50",
+            "suffix": ".hubeilt .liaoninglt .neimenggult .neimenggult_s1 .qinghailt .shanxilt .sichuanlt .xinjianglt space"
+        },
+        {
+            "clientId": "oQ2GeYkGBfrjG8iI5727aulmfig3EbpG",
+            "clientName": "小度智能屏9C电信版",
+            "appid": "dm3C18071EBEE32106",
+            "suffix": ".pension _njdx _njdx.ahdx _njdx.fjdx _njdx.gddxott _njdx.gxdx _njdx.henandx _njdx.hunandx _njdx.jsdx _njdx.jsdx_s2 _njdx.jsdxdz _njdx.jxdx _njdx.nxdx _njdx.pension _njdx.qhdx _njdx.sxdx _njdx.xjdx _njdx.yndx _njdx.zjdx space"
+        },
+        {
+            "clientId": "EPh64gFXqGUpAmLiibCswNCgWBkwThS8",
+            "clientName": "小度在家9C",
+            "appid": "dm8EB91BEF54F5F8A8",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "4eWV7o6VG3z43FtEy71GpEuSLel0lrnL",
+            "clientName": "红恐龙老人平板",
+            "appid": "dm4D2E10B36DCF2D15",
+            "suffix": "space"
+        },
+        {
+            "clientId": "TAyCbO6tU1uyTp7VC7oe3dNUz6LNUGhY",
+            "clientName": "小度在家4K移动版",
+            "appid": "dmE81F8AE0BD5872D0",
+            "suffix": "_sddz _sddz.nxyd _sddz.xzyd space"
+        },
+        {
+            "clientId": "OmF7ne9TBdRdjORQ9yCUZ9hEK0Xh1TeG",
+            "clientName": "小度在家4K电信版",
+            "appid": "dmF36ADF56B3F51DC4",
+            "suffix": "_njdx _njdx.ahdx _njdx.gddx _njdx.gddxott _njdx.gxdx _njdx.hainandx _njdx.hunandx _njdx.jsdx _njdx.jsdxdz _njdx.jxdx _njdx.nxdx _njdx.pension _njdx.qhdx _njdx.sddx _njdx.sxdx _njdx.xjiptv _njdx.yndx _njdx.zjdx space"
+        },
+        {
+            "clientId": "5Hr28db5mGM0oNqDIgLhEYlKFwXzEQ7f",
+            "clientName": "小度在家4K联通版",
+            "appid": "dm119CFC9A457475E4",
+            "suffix": ".guangdonglt .nxlt .shandonglt space"
+        },
+        {
+            "clientId": "p9wUqEzCDLxGiiItD2IEgOPSlG2EHjIt",
+            "clientName": "小度在家4K广电版",
+            "appid": "dm3D11C5DA26E0320E",
+            "suffix": "space"
+        },
+        {
+            "clientId": "VcQrhjXwTi4MOSCr4qUDY2jmDJia9nAk",
+            "clientName": "小度在家X9Pro",
+            "appid": "dm0007FCCF937DC971",
+            "suffix": ".tts space"
+        },
+        {
+            "clientId": "uJiGZYS4l91bQdzfYpdXqtXuyQCulSdZ",
+            "clientName": "小度在家8C通力电信版",
+            "appid": "dm459CAE6A8BB9D9B9",
+            "suffix": "_njdx _njdx.jsdx space"
+        },
+        {
+            "clientId": "FSLTF005PN1woattGzOXEfa3xDg1slL8",
+            "clientName": "小度在家8C通力移动版",
+            "appid": "dm6AB94D2BE3A5D65D",
+            "suffix": "space"
+        },
+        {
+            "clientId": "JkSCZmBKWIDtvHP8EfSFGHypY5v0etJQ",
+            "clientName": "小度在家8CLite公开版",
+            "appid": "dmCA413B298FE58CA3",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "t1RU6ap9Z0ngc5OmqPJ8iz00L5sEnnxr",
+            "clientName": "小度在家8CLite移动版",
+            "appid": "dm4E61A05626C45BD6",
+            "suffix": ".gdyd .jsyd .xjyd .zjyd space"
+        },
+        {
+            "clientId": "GqWSAMMzFaATNoeC2xOfyqv5tKtpnbbE",
+            "clientName": "小度在家8CLite联通版",
+            "appid": "dmA39B1947ABDCFFA0",
+            "suffix": "space"
+        },
+        {
+            "clientId": "9D4BgoYwugSgz5H5sBTiM6lw2Ns46KVu",
+            "clientName": "小度在家X9Lite公开版",
+            "appid": "dm1954FB3A7F608D98",
+            "suffix": ".pension .pension_common space"
+        },
+        {
+            "clientId": "cC2kM9TMUUC6drXL2umJrbepy4ojVCc7",
+            "clientName": "小度在家9CLite公开版",
+            "appid": "dmD8A72EF8D7734562",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "Ay3GCbR8ruP2brZipqaWIvR0ybryHodj",
+            "clientName": "小度在家9CLite移动版",
+            "appid": "dmD4825D5728EB131A",
+            "suffix": "space"
+        },
+        {
+            "clientId": "xsAEmVa7CpaLwowhD6vlzKz8OfMVOLrP",
+            "clientName": "小度在家9CLite联通版",
+            "appid": "dm29F0B61AEFF0BC59",
+            "suffix": ".hubeilt .neimenggult .shanxilt .xinjianglt space"
+        },
+        {
+            "clientId": "lBVyhLuXlfzp8atWPkGNHmYIaMNsSSCR",
+            "clientName": "小度在家9CLite电信版",
+            "appid": "dm779ED62C080DFCA7",
+            "suffix": "_njdx _njdx.ahdx _njdx.gddxott _njdx.gxdx _njdx.hainandx _njdx.henandx _njdx.hunandx _njdx.jsdx_s2 _njdx.jsdxdz _njdx.jxdx _njdx.nmgdx _njdx.nxdx _njdx.qhdx _njdx.sxdx _njdx.xjdx _njdx.yndx _njdx.zjdx space"
+        },
+        {
+            "clientId": "rk4rW7tqKXvvkkMzudECn4vnsLTVpLjB",
+            "clientName": "小度在家X9Pro Lite公开版",
+            "appid": "dm6CD7D0246151AE2D",
+            "suffix": ".pension space"
+        },
+        {
+            "clientId": "nk7C4Q7MtXBLPdoWfU8kxX8QKansy0NC",
+            "clientName": "小度在家8CLite电信版",
+            "appid": "dm916FAE4FA4690787",
+            "suffix": "_njdx _njdx.ahdx _njdx.fjdx _njdx.gxdx _njdx.hainandx _njdx.henandx _njdx.hunandx _njdx.jxdx _njdx.nxdx _njdx.qhdx _njdx.sxdx _njdx.xjdx _njdx.yndx _njdx.zjdx space"
+        },
+        {
+            "clientId": "ROh6tqtkZa5c04iYhe6duxkb6lkdlf44",
+            "clientName": "小度在家8CLite晨光",
+            "appid": "dm0A06C43AAB734BBC",
+            "suffix": ".tts space"
+        },
+        {
+            "clientId": "DT9gwJxQLOCUxsgk47AfJ3r8hUGJyzk2",
+            "clientName": "观唐",
+            "appid": "dm1BA8DDA454762DE2",
+            "suffix": ".jddz space"
+        },
+        {
+            "clientId": "Km3QvaTd1Ghp0XJjOOePTIVXM6KF3nC7",
+            "clientName": "观唐京东版",
+            "appid": "dm6DD145F6867837E5",
+            "suffix": "space"
+        },
+        {
+            "clientId": "yaBtqkFQTZQasMx2ofIEQqG2nv7SGFPw",
+            "clientName": "平安健康X8",
+            "appid": "dm8406F4CAF01BE2F7",
+            "suffix": "space"
+        },
+        {
+            "clientId": "O8BHG1Bhejyn5MuegZV2Netxl4s6hazi",
+            "clientName": "小度在家黄山",
+            "appid": "dm27A7A9E19DF073B9",
+            "suffix": "space"
+        },
+        {
+            "clientId": "erly8m3f3FLVj3HrhOU6yceQibhVGBhY",
+            "clientName": "小度在家黄山电信版",
+            "appid": "dm16FD17AE05EFA5E9",
+            "suffix": "_njdx _njdx.ahdx _njdx.gddxott _njdx.gxdx _njdx.hainandx _njdx.henandx _njdx.hunandx _njdx.jsdx_s2 _njdx.jsdxdz _njdx.jxdx _njdx.nmgdx _njdx.nxdx _njdx.qhdx _njdx.sxdx _njdx.xjdx _njdx.yndx _njdx.zjdx space"
+        },
+        {
+            "clientId": "4a8vBk88MBJJzQbULd3vxEQ4VdKQgiCp",
+            "clientName": "小度在家黄山联通版",
+            "appid": "dmA6858AE705955E21",
+            "suffix": "space"
+        },
+        {
+            "clientId": "Z1GRrWAAqlHoy05KbacGWQtuOVEyphfi",
+            "clientName": "小度在家黄山移动版",
+            "appid": "dm0D18D4BE1B75F9B3",
+            "suffix": "space"
+        },
+        {
+            "clientId": "SUlzf22dxTslBaeEAeVu4N0KFza1WM0e",
+            "clientName": "小度在家庐山",
+            "appid": "dm9A7678A7DF5160F5",
+            "suffix": "space"
+        },
+        {
+            "clientId": "mvGvwiVohfsCqckRtZYW7PexN5Tkgaqp",
+            "clientName": "小度在家庐山电信版",
+            "appid": "dm5A051B02206DA6DC",
+            "suffix": "_njdx _njdx.ahdx _njdx.gddxott _njdx.gxdx _njdx.hainandx _njdx.henandx _njdx.hunandx _njdx.jsdx_s2 _njdx.jsdxdz _njdx.jxdx _njdx.nmgdx _njdx.nxdx _njdx.qhdx _njdx.sxdx _njdx.xjdx _njdx.yndx _njdx.zjdx space"
+        },
+        {
+            "clientId": "dYCUL8qjt9C51tWSiLzJk1FQiGhNuqOq",
+            "clientName": "小度在家庐山联通版",
+            "appid": "dm894C18A2B7AECCAD",
+            "suffix": "space"
+        },
+        {
+            "clientId": "WcVy1y94XQbMpucoBXZisyKdbHBLirbp",
+            "clientName": "小度在家庐山移动版",
+            "appid": "dmBBFB3F29EB923B56",
+            "suffix": "space"
+        }
+    ]
+}

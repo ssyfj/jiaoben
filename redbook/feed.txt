@@ -1,0 +1,229 @@
+https://edith.xiaohongshu.com/api/sns/web/v1/feed
+
+
+{
+    "source_note_id": "69046bdd0000000007037b5a",
+    "image_formats": [
+        "jpg",
+        "webp",
+        "avif"
+    ],
+    "extra": {
+        "need_body_topic": "1"
+    },
+    "xsec_source": "pc_feed",
+    "xsec_token": "ABV8lTHfBeM_HWrZLPpaR-JoSOD1v8AWhA3ETlqr0tWI0="
+}
+
+{
+    "code": 0,
+    "success": true,
+    "msg": "成功",
+    "data": {
+        "current_time": 1762484383733,
+        "cursor_score": "",
+        "items": [
+            {
+                "id": "69046bdd0000000007037b5a",
+                "model_type": "note",
+                "note_card": {
+                    "user": {
+                        "user_id": "5cbc1072000000001201ffe5",
+                        "nickname": "李多海",
+                        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/6117381fa12bef4cb39ed160.jpg",
+                        "xsec_token": "ABoCzokImUerxWbdjczmWJtNdHJiGmuc_3q19GDfk2HoY="
+                    },
+                    "last_update_time": 1761897887000,
+                    "interact_info": {
+                        "relation": "none",
+                        "liked": false,
+                        "liked_count": "10+",
+                        "collected": false,
+                        "collected_count": "10+",
+                        "comment_count": "10+",
+                        "share_count": "10+",
+                        "followed": false
+                    },
+                    "image_list": [
+                        {
+                            "url_pre": "http://sns-webpic-qc.xhscdn.com/202511071059/545b0332a048c3a121f84a8d22c61d69/spectrum/1040g0k031oa0995t4u005n5s21p4jvv5h3lj3sg!nd_prv_wlteh_webp_3",
+                            "stream": {},
+                            "height": 3033,
+                            "width": 2274,
+                            "trace_id": "",
+                            "info_list": [
+                                {
+                                    "image_scene": "WB_PRV",
+                                    "url": "http://sns-webpic-qc.xhscdn.com/202511071059/545b0332a048c3a121f84a8d22c61d69/spectrum/1040g0k031oa0995t4u005n5s21p4jvv5h3lj3sg!nd_prv_wlteh_webp_3"
+                                },
+                                {
+                                    "image_scene": "WB_DFT",
+                                    "url": "http://sns-webpic-qc.xhscdn.com/202511071059/68f7276afcd5835e8393763d8182dd97/spectrum/1040g0k031oa0995t4u005n5s21p4jvv5h3lj3sg!nd_dft_wlteh_webp_3"
+                                }
+                            ],
+                            "file_id": "",
+                            "url": "",
+                            "url_default": "http://sns-webpic-qc.xhscdn.com/202511071059/68f7276afcd5835e8393763d8182dd97/spectrum/1040g0k031oa0995t4u005n5s21p4jvv5h3lj3sg!nd_dft_wlteh_webp_3",
+                            "live_photo": false
+                        }
+                    ],
+                    "at_user_list": [],
+                    "share_info": {
+                        "un_share": false
+                    },
+                    "desc": "私藏宝藏路线全都给大家安排好了，快和我一起来玩吧！💖\n#济州酒店[话题]#  #济州市美食[话题]##不一样的旅行体验[话题]#\n@济州君悦酒店 @济州天城",
+                    "video": {
+                        "capa": {
+                            "duration": 267
+                        },
+                        "consumer": {
+                            "origin_video_key": "spectrum/1040g0jg31o9vfrhi50005n5s21p4jvv54g0uqfo"
+                        },
+                        "media": {
+                            "video_id": 137646092969140430,
+                            "video": {
+                                "stream_types": [
+                                    259,
+                                    114,
+                                    115
+                                ],
+                                "biz_name": 110,
+                                "biz_id": "281761313005206362",
+                                "duration": 268,
+                                "md5": "a9a285915c5eab2828acd7c675c50fbf",
+                                "hdr_type": 0,
+                                "drm_type": 0
+                            },
+                            "stream": {
+                                "h265": [
+                                    {
+                                        "stream_desc": "X265_MP4_WEB_114",
+                                        "default_stream": 0,
+                                        "audio_codec": "aac",
+                                        "ssim": 0,
+                                        "weight": 62,
+                                        "width": 720,
+                                        "avg_bitrate": 1783144,
+                                        "height": 1280,
+                                        "rotate": 0,
+                                        "master_url": "http://sns-video-hs.xhscdn.com/stream/1/110/114/01e904646c2560cd010370019a394b7c80_114.mp4",
+                                        "quality_type": "HD",
+                                        "stream_type": 114,
+                                        "format": "mp4",
+                                        "duration": 267772,
+                                        "video_bitrate": 1648491,
+                                        "vmaf": -1,
+                                        "psnr": 37.56399917602539,
+                                        "volume": 0,
+                                        "video_codec": "hevc",
+                                        "audio_bitrate": 128067,
+                                        "audio_channels": 2,
+                                        "backup_urls": [
+                                            "http://sns-bak-v1.xhscdn.com/stream/1/110/114/01e904646c2560cd010370019a394b7c80_114.mp4"
+                                        ],
+                                        "fps": 30,
+                                        "video_duration": 267766,
+                                        "audio_duration": 267770,
+                                        "size": 59684511,
+                                        "hdr_type": 0
+                                    },
+                                    {
+                                        "video_codec": "hevc",
+                                        "audio_duration": 267770,
+                                        "master_url": "http://sns-video-hs.xhscdn.com/stream/1/110/115/01e904646c2560cd010370019a394c80d1_115.mp4",
+                                        "backup_urls": [
+                                            "http://sns-bak-v1.xhscdn.com/stream/1/110/115/01e904646c2560cd010370019a394c80d1_115.mp4"
+                                        ],
+                                        "format": "mp4",
+                                        "duration": 267772,
+                                        "fps": 30,
+                                        "audio_bitrate": 128067,
+                                        "ssim": 0,
+                                        "stream_desc": "X265_MP4_WEB_115",
+                                        "size": 80585964,
+                                        "audio_codec": "aac",
+                                        "vmaf": -1,
+                                        "weight": 70,
+                                        "video_bitrate": 2272959,
+                                        "audio_channels": 2,
+                                        "rotate": 0,
+                                        "psnr": 38.040000915527344,
+                                        "volume": 0,
+                                        "video_duration": 267766,
+                                        "stream_type": 115,
+                                        "default_stream": 0,
+                                        "height": 1920,
+                                        "hdr_type": 0,
+                                        "width": 1080,
+                                        "avg_bitrate": 2407599,
+                                        "quality_type": "HD"
+                                    }
+                                ],
+                                "h266": [],
+                                "av1": [],
+                                "h264": [
+                                    {
+                                        "height": 1280,
+                                        "audio_duration": 267770,
+                                        "rotate": 0,
+                                        "hdr_type": 0,
+                                        "weight": 62,
+                                        "stream_type": 259,
+                                        "format": "mp4",
+                                        "audio_bitrate": 64033,
+                                        "backup_urls": [
+                                            "http://sns-bak-v1.xhscdn.com/stream/1/110/259/01e904646c2560cd010370039a39481626_259.mp4"
+                                        ],
+                                        "duration": 267772,
+                                        "avg_bitrate": 2442302,
+                                        "psnr": 0,
+                                        "video_codec": "h264",
+                                        "volume": 0,
+                                        "fps": 30,
+                                        "vmaf": -1,
+                                        "quality_type": "HD",
+                                        "stream_desc": "WM_X264_MP4",
+                                        "width": 720,
+                                        "size": 81747518,
+                                        "video_bitrate": 2371877,
+                                        "master_url": "http://sns-video-hs.xhscdn.com/stream/1/110/259/01e904646c2560cd010370039a39481626_259.mp4",
+                                        "default_stream": 0,
+                                        "video_duration": 267766,
+                                        "audio_codec": "aac",
+                                        "audio_channels": 2,
+                                        "ssim": 0
+                                    }
+                                ]
+                            }
+                        },
+                        "image": {
+                            "thumbnail_fileid": "frame/110/0/01e904646c2560cd0010000000019a3945be08_0.webp"
+                        }
+                    },
+                    "tag_list": [
+                        {
+                            "id": "61e515f40000000001007e8c",
+                            "name": "济州酒店",
+                            "type": "topic"
+                        },
+                        {
+                            "id": "63df56a60000000001008686",
+                            "name": "济州市美食",
+                            "type": "topic"
+                        },
+                        {
+                            "id": "62b1de730000000001004b7b",
+                            "name": "不一样的旅行体验",
+                            "type": "topic"
+                        }
+                    ],
+                    "time": 1761908474000,
+                    "ip_location": "上海",
+                    "note_id": "69046bdd0000000007037b5a",
+                    "type": "video",
+                    "title": "🌊这么近，那么美，济州岛在等你！！！"
+                }
+            }
+        ]
+    }
+}
